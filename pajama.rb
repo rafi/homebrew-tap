@@ -13,23 +13,23 @@ class Pajama < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rafi/pajama/releases/download/v0.1.0/pajama-v0.1.0-darwin-arm64.tar.gz"
-      sha256 "ff9a77b0ac943f62611dcfbdadb1b030bde2ae05c4594204d924971fa654516a"
+      url "https://github.com/rafi/pajama/releases/download/v0.1.1/pajama-v0.1.1-darwin-arm64.tar.gz"
+      sha256 "a53852bbb4ec782f9ac3479678ab6294ab543ff8d1000e44ec36cf651018700f"
     end
     on_intel do
-      url "https://github.com/rafi/pajama/releases/download/v0.1.0/pajama-v0.1.0-darwin-amd64.tar.gz"
-      sha256 "26ae99b70c8e1c00bbae3b74d7d0abde66825f45d23a5037eefe44d94b9a2358"
+      url "https://github.com/rafi/pajama/releases/download/v0.1.1/pajama-v0.1.1-darwin-amd64.tar.gz"
+      sha256 "49fddadbc6b4b56ed92ed7dcf2f6beec1a6bda936a84af9eeef411ef773b60cb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rafi/pajama/releases/download/v0.1.0/pajama-v0.1.0-linux-arm64.tar.gz"
-      sha256 "c2fa63a90b5f22ef71e33bf07b978cfc8eefa708397cbf251ca03ab4f23bd9ff"
+      url "https://github.com/rafi/pajama/releases/download/v0.1.1/pajama-v0.1.1-linux-arm64.tar.gz"
+      sha256 "14267cbe100e7d554bfb1bbb7b14fa11c9fa770174234a5a431b99e4b4b99296"
     end
     on_intel do
-      url "https://github.com/rafi/pajama/releases/download/v0.1.0/pajama-v0.1.0-linux-amd64.tar.gz"
-      sha256 "6a70eda1726c7726be903da64590382db71ddcd31826eb8535fe064d5b918e4c"
+      url "https://github.com/rafi/pajama/releases/download/v0.1.1/pajama-v0.1.1-linux-amd64.tar.gz"
+      sha256 "8a2262bffa4a508befa276801f3d44dcc102aa2d267e9f2da740a1d6bd087e85"
     end
   end
 
@@ -43,13 +43,14 @@ class Pajama < Formula
     bash_completion.install "completions/pj.bash" => "pj"
     zsh_completion.install "completions/_pj"
     fish_completion.install "completions/pj.fish"
+    pkgshare.install "examples"
   end
 
   def caveats
     <<~EOS
-      To bring omp conversations back with their sessions, copy this example to
-      ~/.config/pj/resume/omp:
-        https://github.com/rafi/pajama/blob/v#{version}/examples/resume/omp
+      To bring omp conversations back with their sessions, copy the example:
+        mkdir -p ~/.config/pj/resume
+        cp #{opt_pkgshare}/examples/resume/omp ~/.config/pj/resume/
     EOS
   end
 
