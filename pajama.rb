@@ -13,23 +13,23 @@ class Pajama < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rafi/pajama/releases/download/v0.1.1/pajama-v0.1.1-darwin-arm64.tar.gz"
-      sha256 "a53852bbb4ec782f9ac3479678ab6294ab543ff8d1000e44ec36cf651018700f"
+      url "https://github.com/rafi/pajama/releases/download/v0.1.2/pajama-v0.1.2-darwin-arm64.tar.gz"
+      sha256 "136e430589fed3ae201d3060324fb7a078e585b14a5f63a0d438f83e7dc0a49e"
     end
     on_intel do
-      url "https://github.com/rafi/pajama/releases/download/v0.1.1/pajama-v0.1.1-darwin-amd64.tar.gz"
-      sha256 "49fddadbc6b4b56ed92ed7dcf2f6beec1a6bda936a84af9eeef411ef773b60cb"
+      url "https://github.com/rafi/pajama/releases/download/v0.1.2/pajama-v0.1.2-darwin-amd64.tar.gz"
+      sha256 "52381128942ec883a3eb21124a303d57be63f8cc6827feac9f39a50a91c0b19f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rafi/pajama/releases/download/v0.1.1/pajama-v0.1.1-linux-arm64.tar.gz"
-      sha256 "14267cbe100e7d554bfb1bbb7b14fa11c9fa770174234a5a431b99e4b4b99296"
+      url "https://github.com/rafi/pajama/releases/download/v0.1.2/pajama-v0.1.2-linux-arm64.tar.gz"
+      sha256 "c9a874c39fcc75c0f97d159104478cfba301e464b8069a422b4c60bf701273d9"
     end
     on_intel do
-      url "https://github.com/rafi/pajama/releases/download/v0.1.1/pajama-v0.1.1-linux-amd64.tar.gz"
-      sha256 "8a2262bffa4a508befa276801f3d44dcc102aa2d267e9f2da740a1d6bd087e85"
+      url "https://github.com/rafi/pajama/releases/download/v0.1.2/pajama-v0.1.2-linux-amd64.tar.gz"
+      sha256 "997e541c928908c5967c522f6e2090ddcc106460d8a929576c5d98cdbe06e403"
     end
   end
 
